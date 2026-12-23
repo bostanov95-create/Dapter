@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="kk"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Күн дәптері</title>
+<meta name="claude:search" content="Қазақша күнделікті жоспарлағыш блокнот. Істерді уақытымен жазуға, ескерту қоюға, күнделік жүргізуге, кіріс пен шығысты есептеп, қаржы кеңесін сұрауға болады.">
+<link href="https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&family=PT+Serif:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0);padding-bottom:env(safe-area-inset-bottom,0);--bg:#eef2f7;--paper:#fff;--ink:#17326b;--line:#cfdbee;--red:#c8404a;color-scheme:light}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0f1521;--paper:#172033;--ink:#dce6fb;--line:#2e3d5c;--red:#ef7a82;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#0f1521;--paper:#172033;--ink:#dce6fb;--line:#2e3d5c;--red:#ef7a82;color-scheme:dark}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "PT Sans",sans-serif}
+main{max-width:640px;margin:auto;padding:16px 12px}
+h1,h2{font-family:"PT Serif",serif;margin:0 0 8px}h1{font-size:28px}h2{font-size:19px}
+section{background:var(--paper);border-left:3px solid var(--red);padding:14px;margin-top:14px}
+.row{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+input,select,textarea,button{font:inherit;color:inherit;background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:8px}
+input[type=text],input[type=number]{flex:1;min-width:120px}
+button{cursor:pointer;font-weight:700}.main{background:var(--ink);color:var(--paper)}
+textarea{width:100%;min-height:128px;border:0;line-height:32px;padding:0;background:repeating-linear-gradient(transparent 0 31px,var(--line) 31px 32px);background-attachment:local}
+li{display:flex;gap:8px;align-items:center;border-bottom:1px solid var(--line);padding:6px 0}ul{list-style:none;margin:0;padding:0}
+li span{flex:1;overflow-wrap:anywhere}li.done span{text-decoration:line-through;opacity:.55}li button{border:0;padding:2px 8px}
+#msg{color:var(--red);font-weight:700}#advice{white-space:pre-wrap}
+main{padding-bottom:90px}section{border:0;border-radius:14px;box-shadow:0 2px 10px #0000001a}
+input,select,button{min-height:44px;border-radius:10px}
+nav{position:fixed;left:0;right:0;bottom:0;display:flex;gap:4px;background:var(--paper);border-top:1px solid var(--line);padding:6px 6px calc(6px + env(safe-area-inset-bottom,0px))}
+nav button{flex:1;border:0}nav button[aria-pressed=true]{background:var(--ink);color:var(--paper)}
+progress{width:100%;accent-color:var(--ink)}[hidden]{display:none!important}
+:root,:root[data-theme=dark]{--a:#0f766e}
+:root[data-c=violet]{--a:#6d28d9}:root[data-c=blue]{--a:#1d4ed8}:root[data-c=rose]{--a:#be123c}
+body{background:linear-gradient(180deg,color-mix(in srgb,var(--a) 18%,var(--bg)),var(--bg) 320px) fixed}
+header{background:linear-gradient(135deg,var(--a),#0b1324);color:#fff;border-radius:20px;padding:18px}
+#stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:12px;text-align:center}
+#stats div{background:#ffffff22;border-radius:12px;padding:8px;font-size:13px}#stats b{display:block;font-size:22px}
+h2{color:var(--a)}.main,nav button[aria-pressed=true]{background:var(--a);border-color:var(--a);color:#fff}
+section{border-radius:18px;animation:in .25s}progress{accent-color:var(--a)}input:focus,textarea:focus,button:focus-visible{outline:2px solid var(--a)}
+.dot{width:44px;border-radius:50%}
+@keyframes in{from{opacity:0;transform:translateY(6px)}}@media(prefers-reduced-motion:reduce){section{animation:none}}
+.bar{margin:8px 0}.bar i{display:block;height:10px;border-radius:8px;background:linear-gradient(90deg,var(--a),#f5b942)}
+section{box-shadow:0 8px 24px #0b132414}header{box-shadow:0 10px 30px #0b132455}button:active{transform:scale(.97)}nav{backdrop-filter:blur(8px)}
+:root,:root[data-theme=dark],:root[data-c]{--bg:#f7f9fc;--paper:#fff;--ink:#1f2937;--line:#e3e8f0;--red:#c8404a;color-scheme:light}
+:root{--a:#0d9488}:root[data-c=violet]{--a:#7c3aed}:root[data-c=blue]{--a:#2563eb}:root[data-c=rose]{--a:#e11d48}
+body{background:var(--bg)}
+header{background:linear-gradient(135deg,color-mix(in srgb,var(--a) 14%,#fff),#fff);color:var(--ink);border:1px solid var(--line);box-shadow:0 4px 18px #1f29370d}
+header h1{color:var(--a)}#stats div{background:#fff;border:1px solid var(--line)}#stats b{color:var(--a)}
+section{border:1px solid var(--line);box-shadow:0 4px 18px #1f29370d;padding:18px}
+input,select,button{border-color:var(--line)}h2{letter-spacing:-.2px}
+.bar i{background:var(--a)}
+:root,:root[data-theme=dark],:root[data-c]{--bg:#81d8d0;--paper:#d5f3f0;--ink:#0f2e2c;--line:#8fd3cc}
+:root{--a:#0b6e68}
+header,#stats div{background:var(--paper)}nav{background:var(--paper)}
+</style><link rel="manifest" href="manifest.json"><meta name="apple-mobile-web-app-capable" content="yes"></head><body><main>
+<header><h1>Күн дәптері</h1><div>Әр күн — мақсатқа бір қадам</div><div id="stats"></div></header>
+<div class="row"><button id="prev" aria-label="Алдыңғы күн">‹</button><input type="date" id="day"><button id="next" aria-label="Келесі күн">›</button><span id="msg" role="status"></span></div>
+<section data-tab="plan"><h2>Айлық мақсаттар</h2><textarea id="goal" placeholder="Осы айдағы мақсатым мен жоспарым…"></textarea></section>
+<section data-tab="plan"><h2>Бүгінгі 3 басты іс</h2><p>Алдымен осыларды бітіріңіз. Ең қиынын таңертең, сергек кезде жасаңыз.</p><div class="row"><input type="text" id="p1" data-k="p1" placeholder="1. Ең маңызды іс"></div><div class="row"><input type="text" id="p2" data-k="p2" placeholder="2."></div><div class="row"><input type="text" id="p3" data-k="p3" placeholder="3."></div></section>
+<section data-tab="plan"><h2>Күн жоспары</h2><p>Уақыт блогы: әр іске нақты сағат қойыңыз.</p>
+<div id="done"></div><progress id="bar" value="0" max="1"></progress><ul id="tasks"></ul>
+<div class="row"><input type="time" id="time"><input type="text" id="task" placeholder="Не істеу керек?"><button class="main" id="add">Қосу</button></div>
+<div class="row"><button id="notify">Ескертуді қосу</button><button id="ics" hidden>Телефон күнтізбесіне сақтау</button></div>
+</section>
+<section data-tab="note"><h2>Кешкі талдау</h2><div class="row"><input type="text" id="q1" data-k="q1" placeholder="Бүгін не жақсы болды?"></div><div class="row"><input type="text" id="q2" data-k="q2" placeholder="Не кедергі болды?"></div><div class="row"><input type="text" id="q3" data-k="q3" placeholder="Ертең нені өзгертемін?"></div></section>
+<section data-tab="note"><h2>Күнделік</h2><textarea id="note" placeholder="Күнім қалай өтті…"></textarea></section>
+<section data-tab="money"><h2>Ақша есебі</h2>
+<div id="sum"></div><p id="rule"></p><h2>Айлық шығыс диаграммасы</h2><div id="chart"></div><ul id="money"></ul>
+<div class="row"><select id="type"><option value="-1">Шығыс</option><option value="1">Кіріс</option></select><input type="number" id="amt" min="0" placeholder="Сома, ₸"><input type="text" id="what" placeholder="Неге?"><button class="main" id="addm">Жазу</button></div>
+<div class="row"><button id="ask" hidden>Қаржы кеңесін алу</button></div>
+<p id="advice"></p>
+</section>
+<section data-tab="more"><h2>Түс таңдау</h2><div class="row"><select id="lang"><option value="0">Қазақша</option><option value="1">Русский</option><option value="2">English</option></select></div><div class="row"><button class="dot" data-col="" aria-label="Жасыл" style="background:#0b6e68"></button><button class="dot" data-col="violet" aria-label="Күлгін" style="background:#6d28d9"></button><button class="dot" data-col="blue" aria-label="Көк" style="background:#1d4ed8"></button><button class="dot" data-col="rose" aria-label="Қызыл" style="background:#be123c"></button></div></section>
+<section data-tab="more"><h2>Сақтық көшірме</h2><p>Жазбалар жоғалмауы үшін көшірмені жиі сақтап тұрыңыз.</p>
+<div class="row"><button class="main" id="backup">Көшірмені сақтау</button><label>Қалпына келтіру <input type="file" id="restore" accept=".json"></label></div></section>
+</main><nav><button data-go="plan">Жоспар</button><button data-go="note">Күнделік</button><button data-go="money">Ақша</button><button data-go="more">Баптау</button></nav>
+<script>
+let lang=0;try{lang=+(JSON.parse(localStorage.getItem('kd'))||{}).l||0}catch(e){}
+const L=(...a)=>a[lang],W={"Күн дәптері": ["Дневник дня", "Day Planner"], "Әр күн — мақсатқа бір қадам": ["Каждый день — шаг к цели", "Every day is a step to your goal"], "Айлық мақсаттар": ["Цели месяца", "Monthly goals"], "Бүгінгі 3 басты іс": ["3 главных дела", "Top 3 tasks"], "Алдымен осыларды бітіріңіз. Ең қиынын таңертең, сергек кезде жасаңыз.": ["Сначала сделайте их. Самое сложное — утром.", "Do these first. Hardest one in the morning."], "Күн жоспары": ["План дня", "Schedule"], "Уақыт блогы: әр іске нақты сағат қойыңыз.": ["Блоки времени: назначьте каждому делу час.", "Time blocking: give each task an hour."], "Қосу": ["Добавить", "Add"], "Ескертуді қосу": ["Включить напоминания", "Enable reminders"], "Телефон күнтізбесіне сақтау": ["Сохранить в календарь", "Save to calendar"], "Кешкі талдау": ["Вечерний разбор", "Evening review"], "Күнделік": ["Дневник", "Journal"], "Ақша есебі": ["Учёт денег", "Money"], "Шығыс": ["Расход", "Expense"], "Кіріс": ["Доход", "Income"], "Жазу": ["Записать", "Save"], "Қаржы кеңесін алу": ["Получить совет", "Get advice"], "Түс таңдау": ["Цвет", "Colour"], "Сақтық көшірме": ["Резервная копия", "Backup"], "Жазбалар жоғалмауы үшін көшірмені жиі сақтап тұрыңыз.": ["Чаще сохраняйте копию.", "Save a backup often."], "Көшірмені сақтау": ["Сохранить копию", "Save backup"], "Қалпына келтіру": ["Восстановить", "Restore"], "Жоспар": ["План", "Plan"], "Ақша": ["Деньги", "Money"], "Баптау": ["Настройки", "Settings"], "Осы айдағы мақсатым мен жоспарым…": ["Мои цели на месяц…", "My goals this month…"], "1. Ең маңызды іс": ["1. Самое важное", "1. Most important"], "Не істеу керек?": ["Что сделать?", "What to do?"], "Бүгін не жақсы болды?": ["Что получилось?", "What went well?"], "Не кедергі болды?": ["Что мешало?", "What got in the way?"], "Ертең нені өзгертемін?": ["Что изменю завтра?", "What will I change tomorrow?"], "Күнім қалай өтті…": ["Как прошёл день…", "How was my day…"], "Сома, ₸": ["Сумма, ₸", "Amount, ₸"], "Неге?": ["На что?", "What for?"], "Айлық шығыс диаграммасы": ["Расходы за месяц", "Monthly spending"]};
+if(lang){const tr=x=>W[x]?W[x][lang-1]:x,w=document.createTreeWalker(document.body,4);let n;while(n=w.nextNode()){const t=n.textContent.trim();if(W[t])n.textContent=n.textContent.replace(t,tr(t))}
+document.querySelectorAll('[placeholder]').forEach(e=>e.placeholder=tr(e.placeholder));document.title=tr(document.title);document.documentElement.lang=['kk','ru','en'][lang]}
+const sure=m=>new Promise(r=>{const d=document.createElement('dialog');d.textContent=m;const w=document.createElement('div');w.className='row';
+[['✓',true],['✕',false]].forEach(([t,v])=>{const b=document.createElement('button');b.textContent=t;b.onclick=()=>{d.close();d.remove();r(v)};w.append(b)});d.append(w);document.body.append(d);d.showModal()});
+const give=async(name,data,type)=>{const dl=window.claude?await claude.use('downloads'):null;if(dl){try{await dl.save({filename:name,data})}catch(e){}return}
+const u=document.createElement('a');u.href=URL.createObjectURL(new Blob([data],{type}));u.download=name;u.click()};
+const $=id=>document.getElementById(id),iso=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+let S={t:[],m:[],n:{}};try{S=JSON.parse(localStorage.getItem('kd'))||S}catch(e){}
+const save=()=>{try{localStorage.setItem('kd',JSON.stringify(S))}catch(e){say(L("Сақталмады","Не сохранено","Not saved"))}};
+const say=x=>$('msg').textContent=x;
+$('day').value=iso(new Date());
+function item(list,text,x,done,toggle){const li=document.createElement('li');if(done)li.className='done';
+if(toggle){const c=document.createElement('input');c.type='checkbox';c.checked=done;c.onchange=toggle;li.append(c)}
+const s=document.createElement('span');s.textContent=text;const b=document.createElement('button');b.textContent='✕';b.ariaLabel=L("Өшіру","Удалить","Delete");
+b.onclick=async()=>{if(!await sure(L("Өшірілсін бе?","Удалить?","Delete?")))return;list.splice(list.indexOf(x),1);save();draw()};li.append(s,b);return li}
+function draw(){const d=$('day').value;
+$('tasks').replaceChildren(...S.t.filter(x=>x.d==d).sort((a,b)=>a.h.localeCompare(b.h)).map(x=>item(S.t,(x.h?x.h+'  ':'')+x.x,x,x.done,()=>{x.done=!x.done;save();draw()})));
+$('note').value=S.n[d]||'';
+const all=S.t.filter(x=>x.d==d),ok=all.filter(x=>x.done).length;let run=0;const c=new Date(d+'T12:00'),has=()=>S.t.some(x=>x.d==iso(c)&&x.done);if(!has())c.setDate(c.getDate()-1);while(has()){run++;c.setDate(c.getDate()-1)}
+$('stats').innerHTML='<div><b>'+all.length+''+L("</b>іс</div>","</b>дел</div>","</b>tasks</div>")+'<div><b>'+(all.length?Math.round(ok/all.length*100):0)+'%'+L("</b>орындалды</div>","</b>готово</div>","</b>done</div>")+'<div><b>'+run+L("</b>күн қатарынан</div>","</b>дней подряд</div>","</b>day streak</div>");document.querySelectorAll('[data-k]').forEach(e=>e.value=((S.k||{})[d]||{})[e.dataset.k]||'');
+const day=S.t.filter(x=>x.d==d),k=day.filter(x=>x.done).length;$('done').textContent=day.length?L("Орындалды: ","Выполнено: ","Done: ")+k+' / '+day.length:L("Әзірге іс жоқ","Пока нет дел","No tasks yet");$('bar').value=day.length?k/day.length:0;$('goal').value=(S.g||{})[d.slice(0,7)]||'';
+$('money').replaceChildren(...S.m.filter(x=>x.d==d).map(x=>item(S.m,(x.s>0?'+':'−')+x.a.toLocaleString('ru')+' ₸  '+x.x,x)));
+const mm=S.m.filter(x=>x.d.slice(0,7)==d.slice(0,7)),f=s=>mm.filter(x=>x.s==s).reduce((a,x)=>a+x.a,0);
+const n=x=>Math.round(f(1)*x).toLocaleString('ru')+' ₸';$('rule').textContent=f(1)?L("Алдымен өзіңізге төлеңіз. 50/30/20 бағдары: қажеттілік ","Сначала заплатите себе. 50/30/20: нужды ","Pay yourself first. 50/30/20: needs ")+n(.5)+L(", қалау ",", желания ",", wants ")+n(.3)+L(", жинақ пен қарыз өтеу ",", накопления и долги ",", savings and debt ")+n(.2)+'.':L("Кірісті жазсаңыз, бюджет бөлінісі шығады.","Запишите доход, чтобы увидеть бюджет.","Add income to see the budget split.");
+const g={};mm.filter(x=>x.s<0).forEach(x=>{const k=x.x||'—';g[k]=(g[k]||0)+x.a});const top=Object.entries(g).sort((a,b)=>b[1]-a[1]).slice(0,5);
+$('chart').replaceChildren(...top.map(([k,v])=>{const e=document.createElement('div');e.className='bar';e.textContent=k+' — '+v.toLocaleString('ru')+' ₸';const i=document.createElement('i');i.style.width=v/top[0][1]*100+'%';e.append(i);return e}));
+if(!top.length)$('chart').textContent='—';
+$('sum').textContent=L("Осы айда: кіріс ","За месяц: доход ","This month: income ")+f(1).toLocaleString('ru')+L(" ₸, шығыс "," ₸, расход "," ₸, spent ")+f(-1).toLocaleString('ru')+L(" ₸, қалдық "," ₸, остаток "," ₸, balance ")+(f(1)-f(-1)).toLocaleString('ru')+' ₸'}
+document.querySelectorAll('[data-k]').forEach(e=>e.oninput=()=>{S.k=S.k||{};const d=$('day').value;(S.k[d]=S.k[d]||{})[e.dataset.k]=e.value;save()});
+const col=c=>{document.documentElement.dataset.c=c;S.c=c;save()};col(S.c||'');document.querySelectorAll('[data-col]').forEach(b=>b.onclick=()=>col(b.dataset.col));
+$('lang').value=lang;$('lang').onchange=()=>{S.l=+$('lang').value;save();location.reload()};
+$('day').onchange=()=>{if(!$('day').value)$('day').value=iso(new Date());draw()};
+const shift=n=>{const d=new Date($('day').value+'T12:00');d.setDate(d.getDate()+n);$('day').value=iso(d);draw()};
+$('prev').onclick=()=>shift(-1);$('next').onclick=()=>shift(1);
+const tab=t=>{document.querySelectorAll('[data-tab]').forEach(e=>e.hidden=e.dataset.tab!=t);document.querySelectorAll('[data-go]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.go==t))};
+document.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>tab(b.dataset.go));tab('plan');
+$('task').onkeydown=e=>{if(e.key=='Enter')$('add').click()};
+$('backup').onclick=()=>give('kun-dapteri-'+iso(new Date())+'.json',JSON.stringify(S),'application/json');
+$('restore').onchange=async e=>{try{const d=JSON.parse(await e.target.files[0].text());if(!Array.isArray(d.t)||!Array.isArray(d.m)||!d.n)throw 0;if(!await sure(L("Қазіргі жазбалар көшірмемен ауыстырылсын ба?","Заменить записи копией?","Replace entries with the backup?")))return;S=d;save();draw();say(L("Қалпына келтірілді","Восстановлено","Restored"))}catch(x){say(L("Файл жарамсыз","Неверный файл","Invalid file"))}e.target.value=''};
+$('goal').oninput=()=>{(S.g=S.g||{})[$('day').value.slice(0,7)]=$('goal').value;save()};
+$('note').oninput=()=>{S.n[$('day').value]=$('note').value;save()};
+$('add').onclick=()=>{const x=$('task').value.trim();if(!x)return;S.t.push({d:$('day').value,h:$('time').value,x});$('task').value='';save();draw()};
+$('addm').onclick=()=>{const a=+$('amt').value;if(!(a>0))return say(L("Соманы жазыңыз","Введите сумму","Enter an amount"));S.m.push({d:$('day').value,s:+$('type').value,a,x:$('what').value.trim()});$('amt').value=$('what').value='';say('');save();draw()};
+$('notify').onclick=async()=>{let p='';try{p=await Notification.requestPermission()}catch(e){}let ok=false;if(p=='granted')try{new Notification('Күн дәптері',{body:L("Ескерту қосылды","Напоминания включены","Reminders on")});ok=true}catch(e){}say(ok?L("Ескерту қосылды (бет ашық тұрғанда)","Напоминания включены (пока страница открыта)","Reminders on (while the page is open)"):L("Бұл құрылғыда ескерту тек бет ішінде шығады. Күнтізбеге сақтаңыз","На этом устройстве напоминание видно только на странице. Сохраните в календарь","Reminders only show inside the page here. Save to calendar"))};
+setInterval(()=>{const n=new Date(),d=iso(n),h=n.toTimeString().slice(0,5);S.t.forEach(x=>{if(x.d==d&&x.h&&x.h<=h&&!x.done&&!x.r){x.r=1;save();say('⏰ '+x.x);try{new Notification('Күн дәптері',{body:x.x})}catch(e){}try{navigator.vibrate(500)}catch(e){}}})},15000);
+draw();
+$('ics').hidden=false;$('ask').hidden=false;
+$('ics').onclick=()=>{
+const l=S.t.filter(x=>x.d==$('day').value&&x.h&&!x.done);if(!l.length)return say(L("Алдымен уақыты бар іс қосыңыз","Сначала добавьте дело со временем","Add a task with a time first"));
+const esc=s=>s.replace(/[\\;,]/g,'\\$&'),stamp=new Date().toISOString().replace(/[-:]|\.\d+/g,'');
+const ev=l.map((x,i)=>['BEGIN:VEVENT','UID:kd'+Date.now()+i,'DTSTAMP:'+stamp,'DTSTART:'+x.d.replace(/-/g,'')+'T'+x.h.replace(':','')+'00','DURATION:PT30M','SUMMARY:'+esc(x.x),'BEGIN:VALARM','ACTION:DISPLAY','DESCRIPTION:'+esc(x.x),'TRIGGER:PT0M','END:VALARM','END:VEVENT'].join('\r\n'));
+give('jospar.ics',['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//kun-dapteri//kk',...ev,'END:VCALENDAR'].join('\r\n'),'text/calendar');say(L("Файлды ашып, күнтізбеге қосыңыз","Откройте файл и добавьте в календарь","Open the file and add it to your calendar"))};
+$('ask').onclick=()=>{
+const m=$('day').value.slice(0,7),l=S.m.filter(x=>x.d.startsWith(m));if(!l.length)return say(L("Алдымен кіріс не шығыс жазыңыз","Сначала запишите доход или расход","Record income or an expense first"));
+const sum=a=>a.reduce((t,x)=>t+x.a,0),inc=sum(l.filter(x=>x.s>0)),ex=l.filter(x=>x.s<0),out=sum(ex),f=n=>Math.round(n).toLocaleString('ru')+' ₸',r=[];
+if(!inc)r.push(L("Кірісті де жазыңыз, сонда талдау дәлірек болады.","Запишите и доход, тогда анализ будет точнее.","Add income too for a better analysis."));
+else if(out>inc)r.push(L("Шығыс кірістен ","Расходы выше дохода на ","Spending exceeds income by ")+f(out-inc)+L(" асып тұр. Міндетті емес шығындарды уақытша тоқтатыңыз.",". Приостановите необязательные траты.",". Pause non-essential spending."));
+else if(out>inc*.9)r.push(L("Кірістің 90%-дан көбі жұмсалды. Жаңа ірі сатып алуды кейінге қалдырыңыз.","Потрачено более 90% дохода. Отложите крупные покупки.","Over 90% of income is spent. Delay big purchases."));
+else r.push(L("Қалдық ","Остаток ","Balance ")+f(inc-out)+L(". Оның бір бөлігін (мысалы, кірістің 10%-ы: ",". Отложите часть (например, 10% дохода: ",". Save part of it (e.g. 10% of income: ")+f(inc*.1)+L(") бөлек жинаққа салыңыз.",") в накопления.",") separately."));
+if(ex.length){const g={};ex.forEach(x=>{const k=x.x.toLowerCase()||L("сипаты жоқ","без описания","no description");g[k]=(g[k]||0)+x.a});const [k,v]=Object.entries(g).sort((a,b)=>b[1]-a[1])[0];r.push(L("Ең үлкен шығыс: ","Самый большой расход: ","Biggest expense: ")+k+' — '+f(v)+' ('+Math.round(v/out*100)+L("%). Үнемдеуді осыдан бастап қарап көріңіз.","%). Начните экономить с него.","%). Start saving there."))}
+$('advice').textContent=r.join('\n')};
+</script><script>if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js')</script></body></html>

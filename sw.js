@@ -1,0 +1,2 @@
+self.addEventListener('install',e=>e.waitUntil(caches.open('kd1').then(c=>c.addAll(['./','index.html','manifest.json']))));
+self.addEventListener('fetch',e=>e.respondWith(fetch(e.request).then(r=>{const c=r.clone();if(r.ok)caches.open('kd1').then(k=>k.put(e.request,c));return r}).catch(()=>caches.match(e.request))));
